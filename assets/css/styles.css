@@ -681,7 +681,8 @@ html.is-locked, html.is-locked body { overflow: hidden; }
     body { font-size: 10.5pt; line-height: 1.45; }
     .print-only { display: block; }
     .org-link .arrow { display: none; }
-    .print-contact { margin-top: 3pt; font-size: 8.5pt; color: #444; }
+    .print-contact { margin-top: 4pt; font-size: 10pt; font-weight: 600; color: #111; }
+    .print-contact a { color: var(--accent); text-decoration: none; }
     .profile { display: grid; grid-template-columns: 58pt 1fr; column-gap: 12pt; align-items: start; text-align: left; padding-bottom: 10pt; margin-bottom: 14pt; border-bottom: 1px solid #ddd; }
     .profile .avatar { grid-row: span 2; }
     .aside__meta { justify-content: flex-start; }
