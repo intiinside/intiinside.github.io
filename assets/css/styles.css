@@ -189,7 +189,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 .socials a:hover { color: var(--text); background: var(--bg-hover); transform: translateY(-2px); }
 .socials .brand { fill: currentColor; stroke: none; }
 
-.print-only { display: none; }
+.print-only, .print-inline { display: none; }
 
 /* Menú con iconos */
 .toc ul { display: grid; gap: 2px; }
@@ -680,6 +680,8 @@ html.is-locked, html.is-locked body { overflow: hidden; }
     @page { size: A4; margin: 14mm 14mm; }
     body { font-size: 10.5pt; line-height: 1.45; }
     .print-only { display: block; }
+    .print-inline { display: inline; }
+    .screen-only { display: none !important; }
     .org-link .arrow { display: none; }
     .print-contact { margin-top: 4pt; font-size: 10pt; font-weight: 600; color: #111; }
     .print-contact a { color: var(--accent); text-decoration: none; }
